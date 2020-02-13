@@ -1,4 +1,5 @@
 Welcome to the reactor-by-twhuo wiki!
+
 简单看看 WebFlux 是如何分发请求的
 使用过 Spring MVC 的小伙伴们，应该到知道 Spring MVC 的前端控制器是 DispatcherServlet, 而 WebFlux 是 DispatcherHandler，它实现了 WebHandler 接口：
 
@@ -13,3 +14,8 @@ Welcome to the reactor-by-twhuo wiki!
 ③：根据具体的请求地址获取对应的 handlerMapping;
 ④：调用具体业务方法，也就是我们定义的接口方法；
 ⑤：处理返回的结果；
+
+reactor源码分析
+
+类图 与 时序图：
+![reactor类图与时序图](https://img-blog.csdnimg.cn/2019013119594279.jpg?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2ZneWlidXBp,size_16,color_FFFFFF,t_70)
