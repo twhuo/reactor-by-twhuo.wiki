@@ -18,4 +18,4 @@ Welcome to the reactor-by-twhuo wiki!
 reactor源码分析
 
 类图 与 时序图：
-![reactor类图与时序图](https://img-blog.csdnimg.cn/2019013119594279.jpg)
+![reactor类图时序图](https://img-blog.csdnimg.cn/2019013119594279.jpg)
